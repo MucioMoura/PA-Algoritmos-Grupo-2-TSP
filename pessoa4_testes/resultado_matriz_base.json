@@ -1,0 +1,33 @@
+{
+  "arquivo_entrada": "data/matriz_base.json",
+  "quantidade_cidades": 6,
+  "origem": "A",
+  "backtracking": {
+    "rota": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "M",
+      "G",
+      "A"
+    ],
+    "custo": 2700,
+    "estados_explorados": 326,
+    "tempo_ms": 0.2119
+  },
+  "branch_and_bound": {
+    "rota": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "M",
+      "G",
+      "A"
+    ],
+    "custo": 2700,
+    "estados_explorados": 16,
+    "tempo_ms": 0.3594
+  }
+}
