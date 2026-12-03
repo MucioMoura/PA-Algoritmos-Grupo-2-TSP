@@ -8,7 +8,7 @@
 
 ## 🎥 Vídeo de Apresentação
 
-> **Link do vídeo no YouTube:** `[INSIRA AQUI O LINK DO VÍDEO NO YOUTUBE]`
+> **[Link do vídeo no YouTube](https://youtu.be/anH7cAPo1do)**
 
 ---
 
@@ -169,8 +169,8 @@ Considere $n$ como o número de cidades na instância:
 
 1. Clone o repositório e acesse a pasta do projeto:
    ```bash
-   git clone <URL_DO_REPOSITORIO>
-   cd <PASTA_DO_PROJETO>
+   git clone https://github.com/MucioMoura/PA-Algoritmos-Grupo-2-TSP
+   cd PA-Algoritmos-Grupo-2-TSP
    ```
 
 2. Instale a biblioteca necessária para a interface no terminal:
